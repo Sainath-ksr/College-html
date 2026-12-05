@@ -98,7 +98,7 @@ git clone https://github.com/Sainath-ksr/College-html.git
 **2. Navigate to the project directory**
 
 ```bash
-cd snist-college-website
+cd College-html
 ```
 
 **3. Open the project in Visual Studio Code**
